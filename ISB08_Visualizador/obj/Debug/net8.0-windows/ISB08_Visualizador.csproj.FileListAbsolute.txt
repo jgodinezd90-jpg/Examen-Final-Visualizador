@@ -1,0 +1,30 @@
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.exe
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.deps.json
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.runtimeconfig.json
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.dll
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.pdb
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.AssemblyInfoInputs.cache
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.AssemblyInfo.cs
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.csproj.CoreCompileInputs.cache
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.dll
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\refint\ISB08_Visualizador.dll
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.pdb
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.genruntimeconfig.cache
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ref\ISB08_Visualizador.dll
+C:\Users\Soporte\Downloads\ISB08_Visualizador\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Vi.EA52EC49.Up2Date
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.exe
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.deps.json
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.runtimeconfig.json
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.dll
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\bin\Debug\net8.0-windows\ISB08_Visualizador.pdb
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.AssemblyInfoInputs.cache
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.AssemblyInfo.cs
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.csproj.CoreCompileInputs.cache
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.dll
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\refint\ISB08_Visualizador.dll
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.pdb
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Visualizador.genruntimeconfig.cache
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ref\ISB08_Visualizador.dll
+C:\Users\LATITUDE 3410\OneDrive\Desktop\ISB08_Visualizador2\ISB08_Visualizador\ISB08_Visualizador\obj\Debug\net8.0-windows\ISB08_Vi.EA52EC49.Up2Date

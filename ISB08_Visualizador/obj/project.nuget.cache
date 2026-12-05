@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "ob8jdooGsLU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LATITUDE 3410\\OneDrive\\Desktop\\ISB08_Visualizador2\\ISB08_Visualizador\\ISB08_Visualizador\\ISB08_Visualizador.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LATITUDE 3410\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.31\\microsoft.windowsdesktop.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\LATITUDE 3410\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.31\\microsoft.netcore.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\LATITUDE 3410\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.31\\microsoft.aspnetcore.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\LATITUDE 3410\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.31\\microsoft.netcore.app.host.win-x64.8.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
